@@ -1,5 +1,5 @@
 # Lab Topology 
-The base topography is set to practice on 2 different clients (1 Windows and 1 Linux) within the homelab. This allows to verify functionality within
+The base topology is set to practice on 2 different clients (1 Windows and 1 Linux) within the homelab. This allows to verify functionality within
 both interfaces, and to take the practices to test within the main environment outside the VMs. 
 Below is the selected topography of the hacking lab setup: 
 

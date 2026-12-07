@@ -46,5 +46,3 @@ Captures like the following should appear within the **urlsnarf** window:
 <METASPLOITABLE2_IP> -- "[DATE_AND_TIME -0500] "GET http://www.google.com/ HTTP/"1.0" -- "-" "wget/1.10.2"
 ```
 6. To close out and reset the ARP tables once captured, return to each terminal window within the Kali machine and hit *CTRL+C*. 
-
-# Time to Detect

@@ -45,4 +45,6 @@ Captures like the following should appear within the **urlsnarf** window:
 ``` 
 <METASPLOITABLE2_IP> -- "[DATE_AND_TIME -0500] "GET http://www.google.com/ HTTP/"1.0" -- "-" "wget/1.10.2"
 ```
-6. To close out and reset the ARP tables once captured, return to each terminal window within the Kali machine and hit *CTRL+C*. 
+6. To close out and reset the ARP tables once captured, return to each terminal window within the Kali machine and hit *CTRL+C*.
+
+Once completer, we have a list of traffic that has been intercepted from our Metasploitable target VM through an ARP Spoof or a Man-in-the-Middle attack. This whole process can also be put together in a [python script](./arpSpoof.py) to be run automatically when executed, and stopped when you type on your keyboard. 

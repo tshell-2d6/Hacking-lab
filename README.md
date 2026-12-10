@@ -11,8 +11,7 @@ A wiki and summary of the topology and techniques used when learning to hack
 
 ## Contents
 
-1. [Summary](#1-summary)
-2. [Topology](./Setup/Topology.md)/[Testing Connections](./Setup/Connections.md)
-3. Hacking Techniques
+1. [Topology](./Setup/Topology.md)/[Testing Connections](./Setup/Connections.md)
+2. Hacking Techniques
    - [ARP Spoofing](./Part-1/ARP-Spoofing/Arp-Spoof.md) and [Detecting](./Part-1/ARP-Spoofing/Detecting-ARP-Spoof.md)
    -  
